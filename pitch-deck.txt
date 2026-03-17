@@ -1,0 +1,108 @@
+# ArenaX
+
+
+  
+## The Problem
+
+Grassroots sports tournaments (especially cricket) are highly fragmented.
+
+Today:
+- Tournaments are shared across WhatsApp groups
+- Facebook pages are cluttered and unstructured
+- Players struggle to discover relevant tournaments nearby
+- Organizers struggle to reach the right audience
+
+There is no single platform to discover, track, and join local tournaments.
+
+---
+
+## The Solution
+
+ArenaX is building a discovery platform for grassroots sports tournaments.
+
+- Players can discover tournaments based on location
+- Organizers can list and promote their tournaments
+- Structured, searchable, and real-time information
+
+Starting with cricket in West Bengal.
+
+---
+
+## Why Now
+
+- Massive growth of local tournaments (especially tennis ball cricket)
+- High smartphone penetration
+- Communities already active on Facebook & WhatsApp
+- No dominant player solving this at the grassroots level
+
+---
+
+## Current Status
+
+- MVP built (Flutter app)
+- Basic backend setup completed
+- Initial data collection from Facebook & WhatsApp groups
+- Preparing for first user onboarding
+
+---
+
+## Vision
+
+To become the go-to platform for discovering and managing local sports tournaments across South Asia.
+
+---
+
+## What We Need
+
+We are looking for:
+
+### Technical Co-founder / Mobile Engineer
+
+- Improve and scale the existing app
+- Build new features fast
+- Optimize performance and UX
+- Help define the technical roadmap
+
+---
+
+## What You'll Get
+
+- Early-stage ownership
+- Direct impact on product and direction
+- Opportunity to grow into a core team member
+- Equity-based upside (long-term)
+
+---
+
+## Culture
+
+- Fast execution over perfection
+- Builder mindset
+- High ownership
+- No unnecessary meetings
+- Focus on real users
+
+---
+
+## Why This Can Work
+
+- Clear demand (already visible in existing communities)
+- Strong distribution via social platforms
+- Hyperlocal network effects
+- Expandable to multiple sports and regions
+
+---
+
+## Founder Note
+
+We are not building just another app.
+
+We are building infrastructure for grassroots sports.
+
+If you like building from 0 → 1 and want real ownership, let's talk.
+
+---
+
+## Contact
+
+subhadeep.pramanik@notsecure.in
